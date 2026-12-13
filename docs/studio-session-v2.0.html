@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>What I built with GPT | Greg Spero at The Recording Club</title>
+  <meta name="description" content="Watch Greg Spero’s studio film, compare two mixes and try the room planner. A proposal for 90 days of expanded Codex access.">
+  <link rel="canonical" href="https://astra.gregspero.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://astra.gregspero.com/">
+  <meta property="og:title" content="What I built with GPT | Greg Spero">
+  <meta property="og:description" content="A walkable studio, a room planner and nine tracks in Ableton Live. Watch the 78-second film and hear the mix change.">
+  <meta property="og:image" content="https://astra.gregspero.com/img/greg-at-piano.jpg">
+  <meta property="og:image:alt" content="Greg Spero leaning over the keys at a grand piano">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f9f9f9">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="fonts/big-shoulders-display-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/newsreader-italic-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/greg-at-piano.jpg">
+  <link rel="stylesheet" href="session-v2.0.css">
+  <script defer src="waves-v2.0.js"></script>
+  <script defer src="player-v2.0.js"></script>
+</head>
+<body>
+  <a class="skip" href="#film">Skip to film</a>
+  <header class="wrap">
+    <div class="signature">
+      <a href="https://gregspero.com/"><img src="img/mark.svg" alt="" width="33" height="33">Greg Spero</a>
+      <a href="https://therecording.club/">The Recording Club</a>
+    </div>
+    <time class="page-created" datetime="2026-12-12T19:51:07-08:00">Created 7:51 PM PT, Sat Dec 12 2026</time>
+    <nav aria-label="On this page">
+      <a href="#demos">Demos</a>
+      <a href="#proposal">Proposal for OpenAI <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section id="film" aria-labelledby="title">
+      <div class="cover">
+        <h1 id="title">What I built <em>with GPT</em></h1>
+        <div class="intro">I used the ChatGPT access OpenAI gave me to model my studio and build music tools for Ableton Live.</div>
+        <div class="screen">
+          <video id="movie" controls playsinline preload="none" width="1920" height="1080" poster="img/greg-at-piano.jpg" aria-label="What I built with GPT, a film by Greg Spero">
+            <source src="media/studio-session-v2.0.mp4" type="video/mp4">
+            <track kind="captions" label="English" srclang="en" src="media/studio-session-v2.0.vtt">
+            <a href="media/studio-session-v2.0.mp4">Open the film</a>
+          </video>
+        </div>
+        <div class="transport">
+          <button class="primary js" type="button" id="playFilm" aria-controls="movie"><span class="glyph" aria-hidden="true"></span><span class="verb">Play film</span><span class="runtime">1:18</span></button>
+          <button class="js" type="button" id="captions" aria-controls="movie" aria-label="English captions" aria-pressed="false" title="English captions"><span aria-hidden="true">CC</span></button>
+          <a class="download" href="media/studio-session-v2.0.mp4" download>Save MP4</a>
+        </div>
+      </div>
+      <div class="js timeline">
+        <span id="elapsed">0:00</span>
+        <div class="wave"><canvas aria-hidden="true"></canvas>
+          <input id="scrub" type="range" min="0" max="78" value="0" step="0.1" aria-label="Film position" aria-valuetext="0 seconds">
+        </div>
+        <span>1:18</span>
+      </div>
+      <nav class="js cues" aria-label="Play a film chapter">
+        <button type="button" data-cue="10"><span>0:10</span> Studio model</button>
+        <button type="button" data-cue="23"><span>0:23</span> Room planner</button>
+        <button type="button" data-cue="36"><span>0:36</span> Music tools</button>
+        <button type="button" data-cue="64"><span>1:04</span> The proposal</button>
+      </nav>
+      <div class="notice" role="status" id="movieStatus"></div>
+      <details id="transcript">
+        <summary>Film transcript and captions</summary>
+        <dl>
+          <dt>0:00</dt><dd>The soundtrack is my house rework of the Grateful Dead’s “Shakedown Street.” The opening cuts from a studio walkthrough to moving furniture and mixing music.</dd>
+          <dt>0:05</dt><dd>Greg Spero at the piano. I worked with GPT and Codex at The Recording Club.</dd>
+          <dt>0:10</dt><dd>The camera moves through the 3D club. Overhead measurements are estimates from the plans. I’d check them in the room.</dd>
+          <dt>0:23</dt><dd>In a design study for Rehearsal Room 2, I move furniture on the plan and check how the room looks in 3D.</dd>
+          <dt>0:36</dt><dd>I adjust the mix, then show the 96-bar structure and rhythm parts of my “Franklin’s Tower” study. The “Shakedown Street” player switches between two versions at the same point in the song.</dd>
+          <dt>0:55</dt><dd>On “Flash” I fixed the synth in three bars and kept the vocal intact.</dd>
+          <dt>0:59</dt><dd>Mini Producer 1.1 opens all nine tracks in Ableton Live.</dd>
+          <dt>1:04</dt><dd>I’m asking OpenAI for 90 days of expanded Codex access. I’d record a session each month, pair each take with its revision and log the time and the musicians’ decisions.</dd>
+          <dt>1:15</dt><dd>The music fades. “Shakedown Street” was written by Jerry Garcia and Robert Hunter and performed by the Grateful Dead.</dd>
+        </dl>
+        <a href="media/studio-session-v2.0.vtt" download>Download English captions</a>
+      </details>
+    </section>
+    <section id="demos" class="duo section" aria-labelledby="mixTitle">
+      <div>
+        <h2 id="mixTitle">Hear the mix change</h2>
+        <div class="copy">“Shakedown Street” by the Grateful Dead. My house rework, before and after the mix pass.</div>
+        <div class="copy">Switch as the band comes back in. Listen for the subtle change in the kick under the chorus.</div>
+        <a class="out" href="https://shakedown.gregspero.com/?t=78.5&amp;mix=current">Hear the full comparison</a>
+      </div>
+      <div class="deck" id="deck">
+        <div class="js choices" role="group" aria-label="Choose a version">
+          <button type="button" data-take="0" aria-pressed="true"><b>A</b> Arrangement</button>
+          <button type="button" data-take="1" aria-pressed="false"><b>B</b> Mix + master</button>
+        </div>
+        <div class="js listen">
+          <button id="listen" type="button" aria-label="Play comparison"><span class="glyph" aria-hidden="true"></span></button>
+          <div class="wave"><canvas aria-hidden="true"></canvas>
+            <input id="seek" type="range" min="0" max="12" step="0.1" value="0" aria-label="Comparison position" aria-valuetext="0 seconds">
+          </div>
+          <span id="excerptTime">0:12</span>
+        </div>
+        <div class="js match">Same 12 seconds · Matched volume</div>
+        <div role="status" id="audioStatus" class="notice"></div>
+        <div class="fallback">
+          <a href="media/arrangement-v2.0.mp3">Play A · Arrangement</a>
+          <a href="media/mix-v2.0.mp3">Play B · Mix + master</a>
+        </div>
+      </div>
+    </section>
+    <section class="section rooms" aria-labelledby="roomTitle">
+      <h2 id="roomTitle">Try a different layout</h2>
+      <div class="duo">
+        <article>
+          <a href="https://model.therecording.club/?floor=ground&amp;mode=explore&amp;view=structure">
+            <img loading="lazy" src="img/session-v2.0.jpg" width="1920" height="1080" alt="Cutaway view of The Recording Club studio model">
+            <h3 class="out">Walk the studio</h3>
+          </a>
+          <div class="copy">I mapped the club from photos and video. Explore an earlier public version of the model in the film. Switch to the overhead view for rough measurements.</div>
+        </article>
+        <article>
+          <a href="https://rehearsalroom.therecording.club/layout.html?arrangement=budget-v1.9#render">
+            <img loading="lazy" src="img/rehearsal-study-v1.3.webp" width="1536" height="1024" alt="Design rendering of Rehearsal Room 2 with a keyboard, seating and a drum kit">
+            <h3 class="out">Move the furniture</h3>
+          </a>
+          <div class="copy">In this design study for Rehearsal Room 2, drag a sofa and rotate it to see how much space the band has left.</div>
+        </article>
+      </div>
+    </section>
+    <section class="section duo live" aria-labelledby="liveTitle">
+      <div>
+        <h2 id="liveTitle">Nine tracks in Live</h2>
+        <div class="copy">I used Codex to extend Mini Producer. In December, version 1.1 reopened “Flash” in Ableton Live with nine separate tracks.</div>
+        <div class="copy">I changed how the synth resolved at bars 70, 94 and 122. The other eight audio tracks, including the vocal, stayed identical down to the last byte.</div>
+        <a class="out" href="https://daylight-club-listening.pages.dev/?compare=build-drop&amp;take=current">Hear another work in progress, “Franklin’s Tower”</a>
+      </div>
+      <a class="still" href="img/live-nine-tracks-v1.4.png" aria-label="Enlarge the nine-track Ableton Live arrangement">
+        <img loading="lazy" width="1400" height="660" src="img/live-nine-tracks-v1.4.png" alt="Flash in Ableton Live, with separate voice, piano, guitar, drum, bass, synth, transition, vocal return and title tracks">
+      </a>
+    </section>
+    <section class="section" id="proposal" aria-labelledby="ask">
+      <div class="to">My proposal for OpenAI</div>
+      <h2 id="ask">90 days of expanded Codex access</h2>
+      <div class="lead">I’d bring musicians into The Recording Club for one recorded session a month.</div>
+      <div class="offer">
+        <div><strong>What I’d test</strong>I’d time each change from the moment a musician asks for it until we hear it back. The goal is to try the idea before the next take.</div>
+        <div><strong>What OpenAI would get</strong>Three session reports with paired audio clips, the time from request to playback and a record of which edits the musicians kept or rejected.</div>
+      </div>
+      <div class="askline">I’d use the extra Codex capacity to edit the requested part, rebuild the Live Set and check the other tracks against the original each time the band asks for another pass.</div>
+      <a class="out" href="https://gregspero.com/#contact">Contact Greg Spero</a>
+    </section>
+    <footer>
+      <details id="credits">
+        <summary>Credits and the October film</summary>
+        <ul>
+          <li>I directed the sessions and made the musical choices. GPT and Codex helped me build the 3D viewer, room planner and music workflows.</li>
+          <li>Mini Producer predates this work. The December example shows changes to the Ableton workflow in version 1.1.</li>
+          <li>The film includes a development view of the club. The linked public model is an earlier version. The rehearsal rendering shows a proposal.</li>
+          <li>The soundtrack is a house rework of the Grateful Dead’s <a href="https://www.dead.net/song/shakedown-street">“Shakedown Street”</a>. Music by Jerry Garcia, lyrics by Robert Hunter.</li>
+          <li>The player compares the v1.3 arrangement and v1.4 mix at matched volume. It’s a separate excerpt from the film soundtrack.</li>
+          <li>The study of <a href="https://www.dead.net/song/franklins-tower">“Franklin’s Tower”</a> uses Suno backing. Music by Jerry Garcia and Bill Kreutzmann, lyrics by Robert Hunter.</li>
+          <li>The “Flash” session includes parts generated with ACE Music.</li>
+          <li>Photo of Greg at the piano © Sahil Kotwani.</li>
+          <li><a href="https://astra.gregspero.com/media/astra-demo-film-v1.1.mp4">Watch the October 2026 film · 3:40</a></li>
+        </ul>
+      </details>
+      <a href="#film">Back to the film ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
